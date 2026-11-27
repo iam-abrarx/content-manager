@@ -58,24 +58,27 @@
     </li>
   </ul>
   <p>
-    Google user data is used only to do the uploads and Drive copies the owner asks for.
-    It is not used for anything else.
+    Google user data is used to do the uploads and Drive copies the owner asks for, and to
+    show the owner how those uploads are doing. It is not used for anything else.
   </p>
 
   <h2>Where data is stored</h2>
   <p>
     The sign-in tokens Google gives content_manager are kept only on the owner's own PC,
     encrypted for the owner's Windows user account (Windows Data Protection API). There is
-    no content_manager server: nothing is sent to the developer or to any other service
-    except Google's own APIs, which content_manager calls directly from the owner's PC.
+    no content_manager server, and nothing is sent to the developer. Google's APIs are called
+    directly from the owner's PC. One exception: when an upload has a problem, the owner's own
+    tools may include a short description of it (such as the video's title and the error YouTube
+    or Drive returned) in a request to an AI service the owner has chosen, to work out a fix.
   </p>
 
   <h2>What it does not do</h2>
   <ul>
     <li>It does not sell Google user data.</li>
-    <li>It does not share or transfer Google user data with third parties.</li>
+    <li>It does not share or transfer Google user data with third parties, apart from the short
+      problem descriptions described above, sent by the owner's own tools.</li>
     <li>It does not use Google user data for advertising.</li>
-    <li>It does not use Google user data to train AI or machine learning models.</li>
+    <li>content_manager does not use Google user data to train AI or machine learning models.</li>
   </ul>
 
   <h2>Limited Use</h2>
